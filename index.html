@@ -1,0 +1,1032 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Páginas Temáticas Faceless | La Capitana Faceless • @facelessempire.club</title>
+  <meta name="description" content="Aprende cómo crear, desarrollar y monetizar una página temática en Instagram sin mostrar tu cara. Incluye derechos de marca privada (PLR) y 6 bonus listos para usar." />
+  
+  <!-- Tipografías limpias y editoriales (Inter + Playfair Display para toques elegantes estilo Faceless Route) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            serif: ['Playfair Display', 'serif'],
+          },
+          colors: {
+            brand: {
+              black: '#111113',
+              cream: '#FAF9F6',
+              surface: '#F3F1EC',
+              purple: '#5B21B6',
+              purpleSoft: '#F3E8FF',
+              purpleBorder: '#DDD6FE',
+              gold: '#FACC15',
+              goldHover: '#EAB308',
+              goldDark: '#A16207',
+            }
+          },
+          boxShadow: {
+            'soft': '0 10px 35px -10px rgba(17, 17, 19, 0.08)',
+            'card': '0 4px 20px -2px rgba(17, 17, 19, 0.05)',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background-color: #FAF9F6;
+      color: #111113;
+      overflow-x: hidden;
+    }
+
+    /* Botón minimalista con acento de marca negro + toque dorado o dorado limpio */
+    .btn-minimal {
+      transition: all 0.22s ease;
+    }
+    .btn-minimal:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 10px 25px -5px rgba(17, 17, 19, 0.18);
+    }
+    .btn-minimal:active {
+      transform: translateY(0);
+    }
+
+    /* Mockup editorial limpio del libro */
+    .book-editorial {
+      transform: perspective(1000px) rotateY(-8deg) rotateX(2deg);
+      transition: transform 0.35s ease;
+      box-shadow: 14px 18px 36px rgba(17, 17, 19, 0.18);
+    }
+    .book-editorial:hover {
+      transform: perspective(1000px) rotateY(-2deg) rotateX(0deg);
+    }
+
+    /* Abanico de 3 páginas estilo Faceless Route para los Bonus */
+    .fan-left {
+      transform: rotate(-11deg) translateX(10px) translateY(6px);
+      transition: transform 0.3s ease;
+    }
+    .fan-right {
+      transform: rotate(11deg) translateX(-10px) translateY(6px);
+      transition: transform 0.3s ease;
+    }
+    .bonus-card:hover .fan-left {
+      transform: rotate(-15deg) translateX(6px) translateY(4px);
+    }
+    .bonus-card:hover .fan-right {
+      transform: rotate(15deg) translateX(-6px) translateY(4px);
+    }
+
+    /* Sello dentado estilo "Resell Rights Included" */
+    .seal-badge {
+      background: radial-gradient(circle at 30% 30%, #FDE047, #EAB308);
+      box-shadow: 0 4px 12px rgba(17, 17, 19, 0.25);
+    }
+
+    /* Animación suave para la notificación emergente de compra */
+    @keyframes slideInToast {
+      0% { opacity: 0; transform: translateY(16px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    .toast-enter {
+      animation: slideInToast 0.35s ease forwards;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-brand-purpleSoft selection:text-brand-purple">
+
+  <!-- =========================================================
+       1. BARRA SUPERIOR MINIMALISTA (ESTILO FACELESS ROUTE)
+  ========================================================== -->
+  <div class="bg-brand-black text-white py-2.5 px-4 text-center sticky top-0 z-40">
+    <p class="text-xs sm:text-sm font-medium tracking-wide flex flex-wrap items-center justify-center gap-2">
+      <span class="inline-block px-2 py-0.5 rounded bg-brand-gold text-brand-black font-bold text-[11px] uppercase tracking-wider">
+        81% OFF + 6 Bonus
+      </span>
+      <span class="text-zinc-200">Guía Páginas Temáticas + Licencia PLR</span>
+      <span class="hidden sm:inline text-brand-gold font-semibold">• Acceso Instantáneo</span>
+    </p>
+  </div>
+
+  <!-- =========================================================
+       2. SECCIÓN HERO EDITORIAL Y MINIMALISTA CON MOCKUP MULTIDISPOSITIVO
+  ========================================================== -->
+  <header class="pt-10 pb-16 sm:pt-16 sm:pb-24 px-4 sm:px-6 bg-white border-b border-zinc-200/70">
+    <div class="max-w-4xl mx-auto text-center">
+      
+      <!-- Identidad discreta -->
+      <p class="text-xs sm:text-sm font-semibold tracking-wider uppercase text-brand-purple mb-4">
+        La Capitana Faceless • @facelessempire.club
+      </p>
+
+      <!-- Titular principal con combinación editorial (Sans + Serif cursiva como Faceless Route) -->
+      <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-brand-black leading-[1.15] mb-5">
+        Aprende Cómo Crear y Monetizar una <span class="font-serif italic font-bold text-brand-purple">Página Temática en Instagram</span> Sin Mostrar Tu Cara
+      </h1>
+
+      <!-- Subtítulo limpio -->
+      <p class="text-base sm:text-lg text-zinc-600 max-w-2xl mx-auto leading-relaxed mb-8">
+        El método paso a paso de 72 páginas para empezar desde cero con una cuenta faceless rentable —y con <strong>Derechos de Marca Privada (PLR)</strong> para rebrandearla y venderla como tuya.
+      </p>
+
+      <!-- Bloque Visual Central (Mockup Multidispositivo con tus capturas + Caja de Oferta) -->
+      <div class="bg-brand-cream border border-zinc-200 rounded-3xl p-6 sm:p-10 shadow-soft my-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          
+          <!-- MOCKUP MULTIDISPOSITIVO ESTILO FACELESS ROUTE CON TUS CAPTURAS REALES -->
+          <div class="lg:col-span-6 flex flex-col items-center justify-center pt-4 pb-2">
+            <div class="relative w-full max-w-[380px] h-[285px] sm:h-[305px] flex items-end justify-center select-none">
+              
+              <!-- Hojas de bonus en abanico por detrás (carruseles, vídeos y canva) -->
+              <img src="Sin título 6.jpg" alt="Bonus Carruseles"
+                   onerror="this.replaceWith(createFallbackBox('30 Carruseles', 'Plantillas editables', 'w-20 h-28 rounded-lg border border-zinc-300 bg-white shadow-md absolute top-1 left-9 -rotate-12 z-0'))"
+                   class="w-20 h-28 object-cover object-top rounded-lg border border-zinc-300 bg-white shadow-md absolute top-1 left-9 -rotate-12 z-0" />
+              <img src="Sin título 12.jpg" alt="Bonus Vídeos Faceless"
+                   onerror="this.replaceWith(createFallbackBox('8.000 Vídeos', 'Lujo y nichos', 'w-20 h-28 rounded-lg border border-zinc-300 bg-brand-black text-white shadow-md absolute top-0 left-28 -rotate-2 z-0'))"
+                   class="w-20 h-28 object-cover object-top rounded-lg border border-zinc-300 bg-white shadow-md absolute top-0 left-28 -rotate-2 z-0" />
+              <img src="Sin título 7.jpg" alt="Bonus Guía Canva"
+                   onerror="this.replaceWith(createFallbackBox('Guía Canva', 'Gratis y Pro', 'w-20 h-28 rounded-lg border border-zinc-300 bg-purple-50 shadow-md absolute top-1 right-9 rotate-12 z-0'))"
+                   class="w-20 h-28 object-cover object-top rounded-lg border border-zinc-300 bg-white shadow-md absolute top-1 right-9 rotate-12 z-0" />
+
+              <!-- Sello Dorado "Derechos de Reventa Incluidos" -->
+              <div class="seal-badge w-16 h-16 rounded-full flex items-center justify-center text-center p-1.5 absolute top-5 left-2 z-30 -rotate-12 border-2 border-white">
+                <span class="text-[8px] font-black uppercase leading-tight text-brand-black">
+                  DERECHOS DE REVENTA INCLUIDOS
+                </span>
+              </div>
+
+              <!-- Insignia Canva -->
+              <div class="w-11 h-11 rounded-full bg-gradient-to-tr from-cyan-500 to-brand-purple text-white font-serif italic font-bold text-xs flex items-center justify-center shadow-md absolute top-11 right-3 z-30 border-2 border-white">
+                Canva
+              </div>
+
+              <!-- Monitor Claro Central con tu Portada Real + Miniaturas de Bonus -->
+              <div class="relative z-10 w-60 sm:w-68 flex flex-col items-center mb-3">
+                <div class="w-full h-36 sm:h-40 bg-zinc-100 rounded-t-xl p-1.5 border-2 border-zinc-300 shadow-lg overflow-hidden">
+                  <div class="w-full h-full bg-white rounded-md border border-zinc-200 overflow-hidden grid grid-cols-12">
+                    <img src="Sin título 8.jpg" alt="Portada Páginas Temáticas"
+                         onerror="this.replaceWith(createFallbackBox('MONETIZA', 'Páginas Temáticas', 'col-span-5 w-full h-full bg-brand-black text-white'))"
+                         class="col-span-5 w-full h-full object-cover" />
+                    <div class="col-span-7 p-2 flex flex-col justify-between text-left bg-white">
+                      <div>
+                        <span class="text-[8px] font-bold uppercase tracking-wider text-brand-purple">Guía 72 Págs + Bonus</span>
+                        <p class="text-[11px] font-extrabold text-brand-black leading-tight mt-0.5">Páginas Temáticas</p>
+                        <p class="font-serif italic text-[10px] text-brand-purple leading-tight">Licencia PLR + 6 Bonus</p>
+                      </div>
+                      <div class="grid grid-cols-4 gap-1 pt-1">
+                        <img src="Sin título 6.jpg" alt="Carruseles" onerror="this.replaceWith(createMiniChip('Carruseles'))" class="h-8 w-full object-cover rounded border border-zinc-200" />
+                        <img src="Sin título 7.jpg" alt="Canva" onerror="this.replaceWith(createMiniChip('Canva'))" class="h-8 w-full object-cover rounded border border-zinc-200" />
+                        <img src="Sin título 9.jpg" alt="Vídeos Melanina" onerror="this.replaceWith(createMiniChip('Melanina'))" class="h-8 w-full object-cover rounded border border-zinc-200" />
+                        <img src="Sin título 10.jpg" alt="Vídeos Coqueta" onerror="this.replaceWith(createMiniChip('Coqueta'))" class="h-8 w-full object-cover rounded border border-zinc-200" />
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!-- Base clara del monitor -->
+                <div class="w-full h-3 bg-zinc-200 rounded-b-lg border-x border-b border-zinc-300"></div>
+                <div class="w-14 h-3 bg-zinc-300"></div>
+                <div class="w-24 h-1.5 bg-zinc-200 rounded-full"></div>
+              </div>
+
+              <!-- Tablet clara a la izquierda con tu Portada Real -->
+              <div class="w-20 sm:w-22 h-28 sm:h-32 bg-white rounded-xl p-1 border-2 border-zinc-300 shadow-lg absolute bottom-2 left-3 sm:left-5 z-20 overflow-hidden">
+                <img src="Sin título 8.jpg" alt="Portada en Tablet"
+                     onerror="this.replaceWith(createFallbackBox('Guía PDF', '72 Páginas', 'w-full h-full rounded-lg bg-brand-black text-white'))"
+                     class="w-full h-full object-cover rounded-lg" />
+              </div>
+
+              <!-- Móvil claro delante de la tablet con Cita Real -->
+              <div class="w-11 sm:w-12 h-20 sm:h-22 bg-white rounded-lg p-0.5 border-2 border-zinc-300 shadow-lg absolute bottom-1.5 left-0 sm:left-1 z-30 overflow-hidden">
+                <img src="Captura de pantalla 2026-12-16 a las 19.29.59.png" alt="Cita en móvil"
+                     onerror="this.replaceWith(createFallbackBox('625', 'Citas', 'w-full h-full rounded-md bg-rose-100 text-brand-black'))"
+                     class="w-full h-full object-cover rounded-md" />
+              </div>
+
+              <!-- Portátil claro a la derecha con los Carruseles y Vídeos -->
+              <div class="w-28 sm:w-32 flex flex-col items-center absolute bottom-1.5 right-0 sm:right-2 z-20">
+                <div class="w-24 sm:w-28 h-16 sm:h-18 bg-white rounded-t-lg p-1 border-2 border-zinc-300 shadow-lg overflow-hidden grid grid-cols-2 gap-0.5">
+                  <img src="Sin título 6.jpg" alt="Plantillas Carruseles"
+                       onerror="this.replaceWith(createFallbackBox('30', 'Carruseles', 'w-full h-full rounded-sm bg-zinc-100 text-brand-black'))"
+                       class="w-full h-full object-cover object-top rounded-sm" />
+                  <img src="Sin título 12.jpg" alt="Vídeos Faceless"
+                       onerror="this.replaceWith(createFallbackBox('8.000', 'Vídeos', 'w-full h-full rounded-sm bg-brand-black text-white'))"
+                       class="w-full h-full object-cover object-top rounded-sm" />
+                </div>
+                <div class="w-full h-2 bg-zinc-200 rounded-b-md border border-zinc-300"></div>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- Detalles de oferta minimalistas -->
+          <div class="lg:col-span-6 text-center lg:text-left space-y-4">
+            <div class="flex items-baseline justify-center lg:justify-start gap-3">
+              <span class="text-xl sm:text-2xl text-red-600/80 line-through font-bold">VALOR $197</span>
+              <span class="text-4xl sm:text-5xl font-extrabold text-brand-black">Solo $37 USD</span>
+            </div>
+            <p class="text-sm font-bold text-brand-purple">
+              Ahorras $160 USD hoy • Incluye 6 bonus listos para usar
+            </p>
+
+            <p class="text-sm sm:text-base text-zinc-600 leading-relaxed">
+              <strong>Páginas Temáticas: Guía para Principiantes</strong> te enseña desde cero cómo elegir un nicho rentable, optimizar tu cuenta para SEO, crear Reels y carruseles que atraen seguidores y monetizar sin grabar tu rostro.
+            </p>
+
+            <div class="pt-2">
+              <a href="https://shop.beacons.ai/lacapitanafaceless/807bbb6e-8c32-406a-b76f-060a36d74b63"
+                 target="_blank" rel="noopener noreferrer"
+                 class="btn-minimal w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-4 rounded-xl bg-brand-gold hover:bg-brand-goldHover text-brand-black font-extrabold text-base tracking-wide">
+                <span>Obtener Acceso Instantáneo</span>
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+                </svg>
+              </a>
+              <p class="text-xs text-zinc-500 mt-2.5">
+                Pago único • Descarga inmediata • Acceso de por vida
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- =========================================================
+       3. HISTORIA PERSONAL Y CONEXIÓN + MOCKUP IPHONE DE NOTIFICACIONES
+  ========================================================== -->
+  <section class="py-16 sm:py-24 px-4 sm:px-6">
+    <div class="max-w-4xl mx-auto">
+      
+      <!-- Parte narrativa superior -->
+      <div class="max-w-2xl mx-auto space-y-5 text-left mb-14">
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-brand-black leading-snug">
+          ¿Y si pudieras construir una cuenta rentable desde tu teléfono sin tener que mostrar tu cara?
+        </h2>
+
+        <div class="space-y-4 text-zinc-700 text-base sm:text-lg leading-relaxed">
+          <p>
+            Yo también solía pensar que la única forma de crecer o vender en redes sociales era grabándome todos los días o exponiendo mi vida personal… y sinceramente, eso fue lo que me frenó al principio.
+          </p>
+          <p>
+            Cuando empecé en el mundo digital compré varias guías sobre cómo crecer en Instagram, pero <strong>ninguna estaba centrada exclusivamente en páginas temáticas faceless</strong>. Siempre sentía que faltaba el paso a paso claro.
+          </p>
+          <p>
+            Al enfocarme en un tema específico (empoderamiento, mentalidad y negocios digitales) donde la marca habla por sí sola, logré hacer crecer mi cuenta principal <strong class="text-brand-black">@lacapitanafaceless a más de 50.000 seguidores reales</strong> y monetizarla con productos digitales sin mostrar mi rostro.
+          </p>
+        </div>
+
+        <p class="text-xs text-zinc-400 italic">
+            <!-- Pantalla de bloqueo iPhone con notificaciones reales estilo Stripe -->
+            <div class="bg-gradient-to-b from-zinc-900 via-zinc-950 to-black rounded-[2.1rem] p-3 space-y-2 text-left border border-white/10">
+              <!-- Hora estilo pantalla de bloqueo iOS -->
+              <div class="text-center pt-1 pb-2">
+                <p class="text-[10px] font-medium text-zinc-300">Miércoles, 16 de diciembre</p>
+                <p class="text-3xl font-bold tracking-tight text-white leading-none mt-0.5">8:32</p>
+              </div>
+
+              <!-- Notificación Stripe 1 -->
+              <div class="bg-zinc-800/80 backdrop-blur border border-white/10 rounded-2xl p-2.5 flex items-center gap-2.5">
+                <div class="w-7 h-7 rounded-lg bg-[#635BFF] text-white font-extrabold text-xs flex items-center justify-center shrink-0 shadow-sm">
+                  S
+                </div>
+                <div class="min-w-0 flex-1">
+                  <div class="flex justify-between items-baseline gap-1">
+                    <span class="text-[10px] font-bold text-white truncate">Stripe</span>
+                    <span class="text-[9px] text-zinc-400 shrink-0">2:55 AM</span>
+                  </div>
+                  <p class="text-[10px] text-zinc-200 leading-snug truncate mt-0.5">
+                    You received a payment of <strong class="text-white">$26.00</strong> from…
+                  </p>
+                </div>
+              </div>
+
+              <!-- Notificación Stripe 2 -->
+              <div class="bg-zinc-800/80 backdrop-blur border border-white/10 rounded-2xl p-2.5 flex items-center gap-2.5">
+                <div class="w-7 h-7 rounded-lg bg-[#635BFF] text-white font-extrabold text-xs flex items-center justify-center shrink-0 shadow-sm">
+                  S
+                </div>
+                <div class="min-w-0 flex-1">
+                  <div class="flex justify-between items-baseline gap-1">
+                    <span class="text-[10px] font-bold text-white truncate">Stripe</span>
+                    <span class="text-[9px] text-zinc-400 shrink-0">2:38 AM</span>
+                  </div>
+                  <p class="text-[10px] text-zinc-200 leading-snug truncate mt-0.5">
+                    You received a payment of <strong class="text-white">$47.00</strong> from…
+                  </p>
+                </div>
+              </div>
+
+              <!-- Notificación Stripe 3 -->
+              <div class="bg-zinc-800/80 backdrop-blur border border-white/10 rounded-2xl p-2.5 flex items-center gap-2.5">
+                <div class="w-7 h-7 rounded-lg bg-[#635BFF] text-white font-extrabold text-xs flex items-center justify-center shrink-0 shadow-sm">
+                  S
+                </div>
+                <div class="min-w-0 flex-1">
+                  <div class="flex justify-between items-baseline gap-1">
+                    <span class="text-[10px] font-bold text-white truncate">Stripe</span>
+                    <span class="text-[9px] text-zinc-400 shrink-0">2:01 AM</span>
+                  </div>
+                  <p class="text-[10px] text-zinc-200 leading-snug truncate mt-0.5">
+                    You received a payment of <strong class="text-white">$67.00</strong> from…
+                  </p>
+                </div>
+              </div>
+
+              <!-- Notificación Stripe 4 -->
+              <div class="bg-zinc-800/80 backdrop-blur border border-white/10 rounded-2xl p-2.5 flex items-center gap-2.5">
+                <div class="w-7 h-7 rounded-lg bg-[#635BFF] text-white font-extrabold text-xs flex items-center justify-center shrink-0 shadow-sm">
+                  S
+                </div>
+                <div class="min-w-0 flex-1">
+                  <div class="flex justify-between items-baseline gap-1">
+                    <span class="text-[10px] font-bold text-white truncate">Stripe</span>
+                    <span class="text-[9px] text-zinc-400 shrink-0">1:21 AM</span>
+                  </div>
+                  <p class="text-[10px] text-zinc-200 leading-snug truncate mt-0.5">
+                    You received a payment of <strong class="text-white">$67.00</strong> from…
+                  </p>
+                </div>
+              </div>
+
+              <!-- Notificación Stripe 5 -->
+              <div class="bg-zinc-800/80 backdrop-blur border border-white/10 rounded-2xl p-2.5 flex items-center gap-2.5">
+                <div class="w-7 h-7 rounded-lg bg-[#635BFF] text-white font-extrabold text-xs flex items-center justify-center shrink-0 shadow-sm">
+                  S
+                </div>
+                <div class="min-w-0 flex-1">
+                  <div class="flex justify-between items-baseline gap-1">
+                    <span class="text-[10px] font-bold text-white truncate">Stripe</span>
+                    <span class="text-[9px] text-zinc-400 shrink-0">1:06 AM</span>
+                  </div>
+                  <p class="text-[10px] text-zinc-200 leading-snug truncate mt-0.5">
+                    You received a payment of <strong class="text-white">$19.97</strong> from…
+                  </p>
+                </div>
+              </div>
+
+              <!-- Controles inferiores linterna/cámara y barra home de iOS -->
+              <div class="pt-2 px-3 flex items-center justify-between text-zinc-400">
+                <span class="w-6 h-6 rounded-full bg-zinc-800/90 flex items-center justify-center text-[10px]">⚡</span>
+                <div class="w-24 h-1 bg-white/40 rounded-full"></div>
+                <span class="w-6 h-6 rounded-full bg-zinc-800/90 flex items-center justify-center text-[10px]">📷</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Copy estilo Faceless Route al lado del iPhone -->
+        <div class="md:col-span-7 text-center md:text-left space-y-5">
+          <span class="inline-block px-3 py-1 rounded-full bg-brand-purpleSoft text-brand-purple text-xs font-bold uppercase tracking-wider">
+            +50.000 Seguidores en @lacapitanafaceless
+          </span>
+
+          <h3 class="text-2xl sm:text-3xl font-extrabold text-brand-black leading-snug">
+            Empezando desde cero y vendiendo productos digitales <span class="text-brand-purple">sin tener que crearlos desde cero…</span>
+          </h3>
+
+          <p class="text-lg sm:text-xl font-bold text-brand-black">
+            Construí una comunidad de <span class="text-brand-purple">+50.000 seguidores</span> sin mostrar jamás mi rostro.
+          </p>
+
+          <p class="text-base sm:text-lg text-zinc-600">
+            Hoy recibo notificaciones de ventas de productos digitales directamente en mi móvil cada semana, y en esta guía te entrego la misma estructura paso a paso.
+          </p>
+
+          <div class="pt-2">
+            <a href="https://shop.beacons.ai/lacapitanafaceless/807bbb6e-8c32-406a-b76f-060a36d74b63"
+               target="_blank" rel="noopener noreferrer"
+               class="btn-minimal inline-flex flex-col items-center justify-center px-8 py-4 rounded-xl bg-brand-black hover:bg-zinc-800 text-white font-extrabold text-base">
+              <span>OBTENER ACCESO INSTANTÁNEO →</span>
+              <span class="text-[11px] font-medium text-brand-gold tracking-wider uppercase mt-0.5">+ LICENCIA COMPLETA DE REVENTA (PLR)</span>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       4. CÓMO FUNCIONA (PASOS LIMPIOS ESTILO FACELESS ROUTE)
+  ========================================================== -->
+  <section class="py-16 sm:py-24 px-4 sm:px-6 bg-white border-y border-zinc-200/70">
+    <div class="max-w-3xl mx-auto">
+      <div class="text-center mb-12">
+        <span class="text-xs font-bold uppercase tracking-widest text-brand-purple">Hoja de Ruta</span>
+        <h2 class="text-2xl sm:text-4xl font-extrabold text-brand-black mt-2">Cómo Funciona Paso a Paso</h2>
+      </div>
+
+      <div class="space-y-6">
+        <div class="bg-brand-cream border border-zinc-200/80 rounded-2xl p-6 sm:p-7">
+          <span class="text-xs font-extrabold uppercase tracking-wider text-brand-purple">Paso 1</span>
+          <h3 class="text-lg sm:text-xl font-bold text-brand-black mt-1">Elige tu nicho y optimiza tu cuenta</h3>
+          <p class="text-zinc-600 text-sm sm:text-base mt-2 leading-relaxed">
+            Sigue la guía de 72 páginas para seleccionar un tema con demanda real y configurar tu perfil con SEO (nombre de usuario, palabras clave, biografía con CTA y destacados) para atraer seguidores desde el día 1.
+          </p>
+        </div>
+
+        <div class="bg-brand-cream border border-zinc-200/80 rounded-2xl p-6 sm:p-7">
+          <span class="text-xs font-extrabold uppercase tracking-wider text-brand-purple">Paso 2</span>
+          <h3 class="text-lg sm:text-xl font-bold text-brand-black mt-1">Personaliza tus plantillas y vídeos en Canva</h3>
+          <p class="text-zinc-600 text-sm sm:text-base mt-2 leading-relaxed">
+            No necesitas grabar ni diseñar desde cero. Utiliza los 8.000 vídeos faceless, 30 carruseles y 625 citas incluidos para tener contenido listo para publicar en pocos minutos.
+          </p>
+        </div>
+
+        <div class="bg-brand-cream border border-zinc-200/80 rounded-2xl p-6 sm:p-7">
+          <span class="text-xs font-extrabold uppercase tracking-wider text-brand-purple">Paso 3</span>
+          <h3 class="text-lg sm:text-xl font-bold text-brand-black mt-1">Publica Reels estratégicos y activa el algoritmo</h3>
+          <p class="text-zinc-600 text-sm sm:text-base mt-2 leading-relaxed">
+            Aplica el método de audios en tendencia temprana (&lt;5.000 usos), ganchos magnéticos y una rutina diaria sencilla de 20 minutos de interacción para ganar alcance orgánico sin anuncios.
+          </p>
+        </div>
+
+        <div class="bg-brand-cream border border-zinc-200/80 rounded-2xl p-6 sm:p-7">
+          <span class="text-xs font-extrabold uppercase tracking-wider text-brand-purple">Paso 4</span>
+          <h3 class="text-lg sm:text-xl font-bold text-brand-black mt-1">Monetiza tu página (o revende esta misma guía)</h3>
+          <p class="text-zinc-600 text-sm sm:text-base mt-2 leading-relaxed">
+            Configura tu tienda en Beacons o Stan Store y monetiza mediante productos digitales, menciones, marketing de afiliados o revendiendo esta guía con tu propia marca al 100% de beneficio.
+          </p>
+        </div>
+      </div>
+
+      <div class="text-center mt-10">
+        <a href="https://shop.beacons.ai/lacapitanafaceless/807bbb6e-8c32-406a-b76f-060a36d74b63"
+           target="_blank" rel="noopener noreferrer"
+           class="btn-minimal inline-flex items-center justify-center px-8 py-4 rounded-xl bg-brand-black hover:bg-zinc-800 text-white font-bold text-base">
+          Obtener Acceso Instantáneo • $37 USD
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       6. LOS 6 BONUS GRATUITOS (ESTILO IDÉNTICO A FACELESS ROUTE CON ABANICO + SELLO PLR)
+  ========================================================== -->
+  <section class="py-16 sm:py-24 px-4 sm:px-6 bg-white border-y border-zinc-200/70">
+    <div class="max-w-4xl mx-auto">
+      <div class="text-center mb-14">
+        <p class="font-serif italic text-xl sm:text-2xl text-brand-purple font-semibold">
+          Además 6 Bonus…
+        </p>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-brand-black mt-1">
+          ¡Incluidos Totalmente GRATIS!
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+
+        <!-- BONUS #1 (Abanico con tus vídeos faceless reales) -->
+        <div class="bonus-card bg-brand-cream border border-zinc-200/90 rounded-2xl overflow-hidden shadow-card flex flex-col justify-between">
+          <!-- Barra superior sólida -->
+          <div class="bg-brand-black text-white py-2.5 px-4 text-center font-bold tracking-wider text-sm sm:text-base uppercase">
+            BONUS GRATIS #1
+          </div>
+          
+          <div class="p-6 sm:p-7 text-center flex-1 flex flex-col justify-between">
+            <!-- Mockup abanico de 3 tarjetas con tus capturas reales + sello dorado -->
+            <div class="relative h-44 flex items-center justify-center my-2">
+              <img src="Sin título 9.jpg" alt="Vídeos Melanina"
+                   onerror="this.replaceWith(createFallbackBox('Melanina', 'Parte 1-6', 'fan-left w-24 h-36 rounded-lg border border-zinc-300 shadow-md bg-brand-black text-white'))"
+                   class="fan-left w-24 h-36 object-cover object-top rounded-lg border border-zinc-300 shadow-md bg-brand-black" />
+              <div class="relative z-10">
+                <!-- Sello dorado -->
+                <div class="seal-badge w-12 h-12 rounded-full flex items-center justify-center text-center p-1 absolute -top-4 -left-5 z-20 -rotate-12 border border-white">
+                  <span class="text-[6.5px] font-black uppercase leading-tight text-brand-black">DERECHOS DE REVENTA</span>
+                </div>
+                <img src="Sin título 12.jpg" alt="Vídeos Lujo"
+                     onerror="this.replaceWith(createFallbackBox('8.000 Vídeos', 'Lujo • Viajes', 'w-28 h-40 rounded-lg border-2 border-brand-black shadow-xl bg-brand-black text-white'))"
+                     class="w-28 h-40 object-cover object-top rounded-lg border-2 border-brand-black shadow-xl bg-brand-black" />
+              </div>
+              <img src="Sin título 10.jpg" alt="Vídeos Coqueta Rosa"
+                   onerror="this.replaceWith(createFallbackBox('Coqueta Rosa', 'Reels y Stories', 'fan-right w-24 h-36 rounded-lg border border-zinc-300 shadow-md bg-brand-black text-white'))"
+                   class="fan-right w-24 h-36 object-cover object-top rounded-lg border border-zinc-300 shadow-md bg-brand-black" />
+            </div>
+
+            <div class="mt-4">
+              <h3 class="font-serif italic text-2xl font-bold text-brand-black leading-snug">
+                8.000 Vídeos Faceless Listos
+              </h3>
+              <p class="text-sm text-zinc-600 mt-2 leading-relaxed">
+                7 colecciones temáticas (Lujo, Melanina, Coqueta Rosa, Viajes, Bienes Raíces, Maternidad y Men) listas en Canva y Drive para publicar sin grabarte.
+              </p>
+              <p class="mt-4 text-xs sm:text-sm font-extrabold tracking-wide uppercase">
+                <span class="text-zinc-500">VALOR </span><span class="text-red-600 line-through">$97</span>
+                <span class="text-zinc-400 mx-1">|</span>
+                <span class="text-brand-purple">INCLUIDO GRATIS</span>
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- BONUS #2 (Abanico con tus 30 carruseles reales) -->
+        <div class="bonus-card bg-brand-cream border border-zinc-200/90 rounded-2xl overflow-hidden shadow-card flex flex-col justify-between">
+          <div class="bg-brand-black text-white py-2.5 px-4 text-center font-bold tracking-wider text-sm sm:text-base uppercase">
+            BONUS GRATIS #2
+          </div>
+          
+          <div class="p-6 sm:p-7 text-center flex-1 flex flex-col justify-between">
+            <div class="relative h-44 flex items-center justify-center my-2">
+              <img src="Sin título 6.jpg" alt="Carrusel plantilla izquierda"
+                   onerror="this.replaceWith(createFallbackBox('Plantilla 1-4', 'Canva', 'fan-left w-24 h-36 rounded-lg border border-zinc-300 shadow-md bg-brand-black text-white'))"
+                   class="fan-left w-24 h-36 object-cover object-left-top rounded-lg border border-zinc-300 shadow-md bg-brand-black" />
+              <div class="relative z-10">
+                <div class="seal-badge w-12 h-12 rounded-full flex items-center justify-center text-center p-1 absolute -top-4 -left-5 z-20 -rotate-12 border border-white">
+                  <span class="text-[6.5px] font-black uppercase leading-tight text-brand-black">DERECHOS DE REVENTA</span>
+                </div>
+                <img src="Sin título 6.jpg" alt="30 Carruseles que venden"
+                     onerror="this.replaceWith(createFallbackBox('30 Carruseles', 'Que Venden', 'w-28 h-40 rounded-lg border-2 border-brand-black shadow-xl bg-brand-black text-white'))"
+                     class="w-28 h-40 object-cover object-center rounded-lg border-2 border-brand-black shadow-xl bg-brand-black" />
+              </div>
+              <img src="Sin título 6.jpg" alt="Carrusel plantilla derecha"
+                   onerror="this.replaceWith(createFallbackBox('Plantilla 5-8', 'Editar', 'fan-right w-24 h-36 rounded-lg border border-zinc-300 shadow-md bg-brand-black text-white'))"
+                   class="fan-right w-24 h-36 object-cover object-right-bottom rounded-lg border border-zinc-300 shadow-md bg-brand-black" />
+            </div>
+
+            <div class="mt-4">
+              <h3 class="font-serif italic text-2xl font-bold text-brand-black leading-snug">
+                30 Carruseles Listos Para Publicar
+              </h3>
+              <p class="text-sm text-zinc-600 mt-2 leading-relaxed">
+                Estructuras que venden diseñadas para atraer a tu audiencia ideal y multiplicar los guardados en tu página.
+              </p>
+              <p class="mt-4 text-xs sm:text-sm font-extrabold tracking-wide uppercase">
+                <span class="text-zinc-500">VALOR </span><span class="text-red-600 line-through">$97</span>
+                <span class="text-zinc-400 mx-1">|</span>
+                <span class="text-brand-purple">INCLUIDO GRATIS</span>
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- BONUS #3 (Abanico con tus 3 citas reales) -->
+        <div class="bonus-card bg-brand-cream border border-zinc-200/90 rounded-2xl overflow-hidden shadow-card flex flex-col justify-between">
+          <div class="bg-brand-black text-white py-2.5 px-4 text-center font-bold tracking-wider text-sm sm:text-base uppercase">
+            BONUS GRATIS #3
+          </div>
+          
+          <div class="p-6 sm:p-7 text-center flex-1 flex flex-col justify-between">
+            <div class="relative h-44 flex items-center justify-center my-2">
+              <img src="Captura de pantalla 2026-12-16 a las 19.32.35.jpg" alt="Cita faceless 1"
+                   onerror="this.replaceWith(createFallbackBox('Mentalidad', 'Cita #1', 'fan-left w-24 h-36 rounded-lg border border-zinc-300 shadow-md bg-amber-50 text-brand-black'))"
+                   class="fan-left w-24 h-36 object-cover rounded-lg border border-zinc-300 shadow-md bg-white" />
+              <div class="relative z-10">
+                <div class="seal-badge w-12 h-12 rounded-full flex items-center justify-center text-center p-1 absolute -top-4 -left-5 z-20 -rotate-12 border border-white">
+                  <span class="text-[6.5px] font-black uppercase leading-tight text-brand-black">DERECHOS DE REVENTA</span>
+                </div>
+                <img src="Captura de pantalla 2026-12-16 a las 19.29.59.png" alt="625 Citas preescritas"
+                     onerror="this.replaceWith(createFallbackBox('625 Citas', 'Listas', 'w-28 h-40 rounded-lg border-2 border-brand-black shadow-xl bg-rose-100 text-brand-black'))"
+                     class="w-28 h-40 object-cover rounded-lg border-2 border-brand-black shadow-xl bg-white" />
+              </div>
+              <img src="Captura de pantalla 2026-12-16 a las 19.30.25.png" alt="Cita faceless 2"
+                   onerror="this.replaceWith(createFallbackBox('Enfoque', 'Cita #2', 'fan-right w-24 h-36 rounded-lg border border-zinc-300 shadow-md bg-rose-50 text-brand-black'))"
+                   class="fan-right w-24 h-36 object-cover rounded-lg border border-zinc-300 shadow-md bg-white" />
+            </div>
+
+            <div class="mt-4">
+              <h3 class="font-serif italic text-2xl font-bold text-brand-black leading-snug">
+                625 Citas Listas Para Publicar
+              </h3>
+              <p class="text-sm text-zinc-600 mt-2 leading-relaxed">
+                Frases virales de empoderamiento, mentalidad y afirmaciones listas para personalizar con tu marca y atraer nuevos seguidores.
+              </p>
+              <p class="mt-4 text-xs sm:text-sm font-extrabold tracking-wide uppercase">
+                <span class="text-zinc-500">VALOR </span><span class="text-red-600 line-through">$67</span>
+                <span class="text-zinc-400 mx-1">|</span>
+                <span class="text-brand-purple">INCLUIDO GRATIS</span>
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- BONUS #4 (Tu captura real "Sin título 3.png" de 133 Mockups + sello dorado) -->
+        <div class="bonus-card bg-brand-cream border border-zinc-200/90 rounded-2xl overflow-hidden shadow-card flex flex-col justify-between">
+          <div class="bg-brand-black text-white py-2.5 px-4 text-center font-bold tracking-wider text-sm sm:text-base uppercase">
+            BONUS GRATIS #4
+          </div>
+          
+          <div class="p-6 sm:p-7 text-center flex-1 flex flex-col justify-between">
+            <div class="relative h-44 flex items-center justify-center my-2">
+              <div class="relative">
+                <div class="seal-badge w-12 h-12 rounded-full flex items-center justify-center text-center p-1 absolute -top-2 left-2 z-20 -rotate-12 border border-white">
+                  <span class="text-[6.5px] font-black uppercase leading-tight text-brand-black">DERECHOS DE REVENTA</span>
+                </div>
+                <img src="Sin título 3.png" alt="133 Mockups Editables"
+                     onerror="this.replaceWith(createFallbackBox('133 Mockups', 'Móvil • Tablet • PC', 'w-44 h-36 rounded-lg border border-zinc-300 bg-white text-brand-black shadow-md'))"
+                     class="h-40 w-auto object-contain rounded-lg" />
+              </div>
+            </div>
+
+            <div class="mt-4">
+              <h3 class="font-serif italic text-2xl font-bold text-brand-black leading-snug">
+                133 Mockups de Productos Digitales
+              </h3>
+              <p class="text-sm text-zinc-600 mt-2 leading-relaxed">
+                Maquetas editables en Canva para presentar tus guías y paquetes como los que ves en esta misma página.
+              </p>
+              <p class="mt-4 text-xs sm:text-sm font-extrabold tracking-wide uppercase">
+                <span class="text-zinc-500">VALOR </span><span class="text-red-600 line-through">$67</span>
+                <span class="text-zinc-400 mx-1">|</span>
+                <span class="text-brand-purple">INCLUIDO GRATIS</span>
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- BONUS #5 (Abanico con tus plantillas de portada / ganchos sin revelar frases) -->
+        <div class="bonus-card bg-brand-cream border border-zinc-200/90 rounded-2xl overflow-hidden shadow-card flex flex-col justify-between">
+          <div class="bg-brand-black text-white py-2.5 px-4 text-center font-bold tracking-wider text-sm sm:text-base uppercase">
+            BONUS GRATIS #5
+          </div>
+          
+          <div class="p-6 sm:p-7 text-center flex-1 flex flex-col justify-between">
+            <div class="relative h-44 flex items-center justify-center my-2">
+              <img src="Sin título 2.jpg" alt="Plantilla Hook 1"
+                   onerror="this.replaceWith(createFallbackBox('Viajar', 'Reels', 'fan-left w-24 h-36 rounded-lg border border-zinc-300 shadow-md bg-brand-black text-white'))"
+                   class="fan-left w-24 h-36 object-cover rounded-lg border border-zinc-300 shadow-md bg-brand-black" />
+              <div class="relative z-10">
+                <div class="seal-badge w-12 h-12 rounded-full flex items-center justify-center text-center p-1 absolute -top-4 -left-5 z-20 -rotate-12 border border-white">
+                  <span class="text-[6.5px] font-black uppercase leading-tight text-brand-black">DERECHOS DE REVENTA</span>
+                </div>
+                <div class="w-28 h-40 rounded-lg border-2 border-brand-black shadow-xl bg-brand-black text-white p-3 flex flex-col justify-between text-center">
+                  <span class="text-[8px] font-bold uppercase tracking-widest text-brand-gold">Guía Rápida</span>
+                  <div>
+                    <p class="font-serif italic text-sm font-bold leading-tight text-white">Ganchos &amp; CTA</p>
+                    <p class="text-[9px] text-zinc-300 mt-1">Para Reels Virales</p>
+                  </div>
+                  <span class="text-[8px] text-purple-300 font-semibold">@facelessempire.club</span>
+                </div>
+              </div>
+              <img src="Sin título 8.jpg" alt="Portada Ebook"
+                   onerror="this.replaceWith(createFallbackBox('Portada', 'PLR', 'fan-right w-24 h-36 rounded-lg border border-zinc-300 shadow-md bg-brand-black text-white'))"
+                   class="fan-right w-24 h-36 object-cover rounded-lg border border-zinc-300 shadow-md bg-brand-black" />
+            </div>
+
+            <div class="mt-4">
+              <h3 class="font-serif italic text-2xl font-bold text-brand-black leading-snug">
+                Banco de Ganchos (Hooks) + CTA
+              </h3>
+              <p class="text-sm text-zinc-600 mt-2 leading-relaxed">
+                Estructuras probadas para retener la atención en los primeros 3 segundos de tus Reels y multiplicar los comentarios.
+              </p>
+              <p class="mt-4 text-xs sm:text-sm font-extrabold tracking-wide uppercase">
+                <span class="text-zinc-500">VALOR </span><span class="text-red-600 line-through">$47</span>
+                <span class="text-zinc-400 mx-1">|</span>
+                <span class="text-brand-purple">INCLUIDO GRATIS</span>
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- BONUS #6 (Abanico con tu captura real "Sin título 7.jpg" de Canva) -->
+        <div class="bonus-card bg-brand-cream border border-zinc-200/90 rounded-2xl overflow-hidden shadow-card flex flex-col justify-between">
+          <div class="bg-brand-black text-white py-2.5 px-4 text-center font-bold tracking-wider text-sm sm:text-base uppercase">
+            BONUS GRATIS #6
+          </div>
+          
+          <div class="p-6 sm:p-7 text-center flex-1 flex flex-col justify-between">
+            <div class="relative h-44 flex items-center justify-center my-2">
+              <div class="fan-left w-24 h-36 rounded-lg border border-zinc-300 shadow-md bg-white p-2 flex flex-col justify-between text-left">
+                <span class="text-[8px] font-bold text-brand-purple uppercase">Paso a paso</span>
+                <div class="space-y-1">
+                  <div class="h-1.5 bg-zinc-200 rounded w-full"></div>
+                  <div class="h-1.5 bg-zinc-200 rounded w-4/5"></div>
+                  <div class="h-1.5 bg-brand-purple/30 rounded w-3/5"></div>
+                </div>
+                <span class="text-[7px] text-zinc-400">Canva Gratis y Pro</span>
+              </div>
+              <div class="relative z-10">
+                <div class="seal-badge w-12 h-12 rounded-full flex items-center justify-center text-center p-1 absolute -top-4 -left-5 z-20 -rotate-12 border border-white">
+                  <span class="text-[6.5px] font-black uppercase leading-tight text-brand-black">DERECHOS DE REVENTA</span>
+                </div>
+                <img src="Sin título 7.jpg" alt="Guía Canva Made Easy"
+                     onerror="this.replaceWith(createFallbackBox('CANVA', 'Esencial a Pro', 'w-28 h-40 rounded-lg border-2 border-brand-black shadow-xl bg-purple-700 text-white'))"
+                     class="w-28 h-40 object-cover object-top rounded-lg border-2 border-brand-black shadow-xl bg-white" />
+              </div>
+              <div class="fan-right w-24 h-36 rounded-lg border border-zinc-300 shadow-md bg-white p-2 flex flex-col justify-between text-left">
+                <span class="text-[8px] font-bold text-brand-purple uppercase">36 Páginas</span>
+                <div class="w-full h-14 rounded bg-purple-100 flex items-center justify-center text-brand-purple font-serif italic font-bold text-xs">
+                  Canva
+                </div>
+                <span class="text-[7px] text-zinc-400">Edición rápida</span>
+              </div>
+            </div>
+
+            <div class="mt-4">
+              <h3 class="font-serif italic text-2xl font-bold text-brand-black leading-snug">
+                Canva De Esencial a Asombroso
+              </h3>
+              <p class="text-sm text-zinc-600 mt-2 leading-relaxed">
+                ¿Nueva en Canva? Esta guía de 36 páginas te enseña paso a paso a personalizar tus plantillas y rebrandear tu guía sin experiencia.
+              </p>
+              <p class="mt-4 text-xs sm:text-sm font-extrabold tracking-wide uppercase">
+                <span class="text-zinc-500">VALOR </span><span class="text-red-600 line-through">$47</span>
+                <span class="text-zinc-400 mx-1">|</span>
+                <span class="text-brand-purple">INCLUIDO GRATIS</span>
+              </p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Cierre debajo de los 6 bonus idéntico al de tu captura 3 de Faceless Route -->
+      <div class="text-center mt-12 space-y-3">
+        <p class="text-sm sm:text-base font-bold text-brand-black">
+          ¡También puedes incluir estos mismos bonus cuando vendas tu propia versión!
+        </p>
+        <p class="text-2xl sm:text-3xl font-extrabold text-red-600 line-through">
+          Valor Total de Bonus: $422
+        </p>
+        <p class="font-serif italic text-2xl sm:text-3xl font-bold text-brand-purple">
+          Tuyos GRATIS hoy con la Guía Páginas Temáticas
+        </p>
+        <p class="text-xl sm:text-2xl font-extrabold text-brand-black">
+          Guía Páginas Temáticas + los 6 bonus: $37 USD
+        </p>
+        <div class="pt-3">
+          <a href="https://shop.beacons.ai/lacapitanafaceless/807bbb6e-8c32-406a-b76f-060a36d74b63"
+             target="_blank" rel="noopener noreferrer"
+             class="btn-minimal inline-flex items-center justify-center px-10 py-4 rounded-xl bg-brand-gold hover:bg-brand-goldHover text-brand-black font-extrabold text-base tracking-wide">
+            OBTENER ACCESO INSTANTÁNEO
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       7. RESUMEN DE LA OFERTA (CAJA LIMPIA DE CONVERSIÓN)
+  ========================================================== -->
+  <section class="py-16 sm:py-24 px-4 sm:px-6">
+    <div class="max-w-2xl mx-auto bg-white border border-zinc-200 rounded-3xl p-7 sm:p-11 shadow-soft">
+      
+      <div class="text-center mb-7">
+        <span class="text-xs font-bold uppercase tracking-widest text-brand-purple">Todo Incluido</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-brand-black mt-1">
+          Esto es exactamente lo que recibes hoy:
+        </h2>
+      </div>
+
+      <ul class="space-y-3 text-sm sm:text-base text-zinc-700 border-y border-zinc-200/80 py-6">
+        <li class="flex items-center justify-between">
+          <span>✓ Guía Páginas Temáticas (72 Páginas)</span>
+          <span class="text-zinc-400 line-through">$197</span>
+        </li>
+        <li class="flex items-center justify-between">
+          <span>✓ Derechos de Marca Privada (PLR) + Reventa 100%</span>
+          <span class="text-brand-purple font-semibold">Incluido</span>
+        </li>
+        <li class="flex items-center justify-between">
+          <span>✓ Bonus #1: 8.000 Vídeos Faceless Listos</span>
+          <span class="text-zinc-400 line-through">$97</span>
+        </li>
+        <li class="flex items-center justify-between">
+          <span>✓ Bonus #2: 30 Carruseles Que Venden</span>
+          <span class="text-zinc-400 line-through">$97</span>
+        </li>
+        <li class="flex items-center justify-between">
+          <span>✓ Bonus #3: 625 Citas Preescritas</span>
+          <span class="text-zinc-400 line-through">$67</span>
+        </li>
+        <li class="flex items-center justify-between">
+          <span>✓ Bonus #4: 133 Mockups Editables</span>
+          <span class="text-zinc-400 line-through">$67</span>
+        </li>
+        <li class="flex items-center justify-between">
+          <span>✓ Bonus #5: Banco de Ganchos y CTA</span>
+          <span class="text-zinc-400 line-through">$47</span>
+        </li>
+        <li class="flex items-center justify-between">
+          <span>✓ Bonus #6: Guía Aprende a Usar Canva</span>
+          <span class="text-zinc-400 line-through">$47</span>
+        </li>
+      </ul>
+
+      <div class="text-center mt-7 space-y-2">
+        <p class="text-sm text-zinc-500">Valor total del paquete: <span class="line-through">$619 USD</span></p>
+        <div class="text-4xl sm:text-5xl font-extrabold text-brand-black">
+          Hoy Solo $37 <span class="text-lg font-semibold text-zinc-500">USD</span>
+        </div>
+        <p class="text-xs sm:text-sm text-zinc-600">
+          Pago único • Descarga inmediata • Sin suscripciones mensuales
+        </p>
+
+        <div class="pt-4">
+          <a href="https://shop.beacons.ai/lacapitanafaceless/807bbb6e-8c32-406a-b76f-060a36d74b63"
+             target="_blank" rel="noopener noreferrer"
+             class="btn-minimal w-full inline-flex items-center justify-center gap-2 px-8 py-4 rounded-xl bg-brand-gold hover:bg-brand-goldHover text-brand-black font-extrabold text-base sm:text-lg">
+            <span>Obtener Acceso Instantáneo</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+            </svg>
+          </a>
+        </div>
+
+        <p class="text-xs text-zinc-400 pt-2">
+          Por favor, verifica que tu correo electrónico esté bien escrito al completar tu pedido en Beacons.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       8. PREGUNTAS FRECUENTES (FAQ MINIMALISTA)
+  ========================================================== -->
+  <section class="py-16 sm:py-24 px-4 sm:px-6 bg-white border-t border-zinc-200/70">
+    <div class="max-w-2xl mx-auto">
+      <div class="text-center mb-10">
+        <span class="text-xs font-bold uppercase tracking-widest text-brand-purple">¿Aún tienes dudas?</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-brand-black mt-1">Preguntas Frecuentes</h2>
+      </div>
+
+      <div class="divide-y divide-zinc-200 border-y border-zinc-200">
+        
+        <details class="group py-5">
+          <summary class="flex items-center justify-between cursor-pointer font-bold text-brand-black text-base list-none">
+            <span>¿Necesito seguidores para empezar?</span>
+            <span class="text-brand-purple text-xl font-bold group-open:rotate-45 transition-transform">+</span>
+          </summary>
+          <p class="text-zinc-600 text-sm sm:text-base mt-3 leading-relaxed">
+            ¡No! Puedes empezar literalmente desde cero. La guía te muestra paso a paso cómo elegir tu nicho, optimizar el SEO de tu perfil y atraer a tu audiencia ideal aunque nunca hayas publicado antes.
+          </p>
+        </details>
+
+        <details class="group py-5">
+          <summary class="flex items-center justify-between cursor-pointer font-bold text-brand-black text-base list-none">
+            <span>¿Tengo que mostrar mi cara en algún momento?</span>
+            <span class="text-brand-purple text-xl font-bold group-open:rotate-45 transition-transform">+</span>
+          </summary>
+          <p class="text-zinc-600 text-sm sm:text-base mt-3 leading-relaxed">
+            Nunca. Todo el enfoque está pensado para cuentas temáticas 100% faceless. Además, incluye 8.000 vídeos faceless, 30 carruseles y 625 citas listos para usar sin grabarte.
+          </p>
+        </details>
+
+        <details class="group py-5">
+          <summary class="flex items-center justify-between cursor-pointer font-bold text-brand-black text-base list-none">
+            <span>¿Puedo revender esta guía y quedarme con el 100% de las ganancias?</span>
+            <span class="text-brand-purple text-xl font-bold group-open:rotate-45 transition-transform">+</span>
+          </summary>
+          <p class="text-zinc-600 text-sm sm:text-base mt-3 leading-relaxed">
+            Sí. Incluye Derechos de Marca Privada (PLR) y Derechos de Reventa. Solo tienes que editarla en Canva, cambiarle el título y la portada para hacerla tuya y quedarte con el 100% de cada venta.
+          </p>
+        </details>
+
+        <details class="group py-5">
+          <summary class="flex items-center justify-between cursor-pointer font-bold text-brand-black text-base list-none">
+            <span>¿Necesito pagar publicidad para hacer crecer mi página?</span>
+            <span class="text-brand-purple text-xl font-bold group-open:rotate-45 transition-transform">+</span>
+          </summary>
+          <p class="text-zinc-600 text-sm sm:text-base mt-3 leading-relaxed">
+            No. El método se basa 100% en crecimiento orgánico usando Reels, carruseles, palabras clave y herramientas gratuitas como Canva y CapCut.
+          </p>
+        </details>
+
+        <details class="group py-5">
+          <summary class="flex items-center justify-between cursor-pointer font-bold text-brand-black text-base list-none">
+            <span>¿Cómo recibo el acceso después de comprar?</span>
+            <span class="text-brand-purple text-xl font-bold group-open:rotate-45 transition-transform">+</span>
+          </summary>
+          <p class="text-zinc-600 text-sm sm:text-base mt-3 leading-relaxed">
+            De forma inmediata. Justo después de completar tu pago en Beacons, recibirás en tu correo electrónico el acceso directo a la guía y a los 6 bonus.
+          </p>
+        </details>
+
+        <details class="group py-5">
+          <summary class="flex items-center justify-between cursor-pointer font-bold text-brand-black text-base list-none">
+            <span>¿Cuál es la política de reembolso?</span>
+            <span class="text-brand-purple text-xl font-bold group-open:rotate-45 transition-transform">+</span>
+          </summary>
+          <p class="text-zinc-600 text-sm sm:text-base mt-3 leading-relaxed">
+            Al tratarse de un producto digital con acceso inmediato y derechos PLR/reventa transferidos al instante, todas las ventas son definitivas y no se ofrecen reembolsos.
+          </p>
+        </details>
+
+      </div>
+
+      <!-- Cierre final limpio -->
+      <div class="text-center mt-12">
+        <p class="text-zinc-600 text-sm sm:text-base mb-5">
+          Empieza hoy mismo a construir tu página temática faceless con todo el sistema listo.
+        </p>
+        <a href="https://shop.beacons.ai/lacapitanafaceless/807bbb6e-8c32-406a-b76f-060a36d74b63"
+           target="_blank" rel="noopener noreferrer"
+           class="btn-minimal inline-flex items-center justify-center px-8 py-4 rounded-xl bg-brand-gold hover:bg-brand-goldHover text-brand-black font-extrabold text-base">
+          Obtener Acceso Instantáneo • $37 USD
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       9. FOOTER MINIMALISTA
+  ========================================================== -->
+  <footer class="py-10 px-4 text-center bg-brand-cream border-t border-zinc-200 text-zinc-500 text-xs space-y-2">
+    <p class="font-semibold text-brand-black">
+      © 2026 La Capitana Faceless • @facelessempire.club
+    </p>
+    <p class="max-w-lg mx-auto text-[11px] text-zinc-400">
+      Descargo de responsabilidad: Este sitio no está afiliado ni respaldado por Instagram o Meta. Los resultados individuales varían según el esfuerzo y la constancia de cada usuario.
+    </p>
+  </footer>
+
+  <!-- =========================================================
+       10. VENTANA EMERGENTE DISCRETA DE COMPRAS RECIENTES
+  ========================================================== -->
+  <div id="sales-toast"
+       class="fixed bottom-4 left-4 z-50 hidden max-w-xs sm:max-w-sm bg-white border border-zinc-200 rounded-2xl p-3.5 shadow-soft flex items-center gap-3">
+    <div class="w-10 h-10 rounded-xl bg-brand-black text-brand-gold flex items-center justify-center font-extrabold text-sm shrink-0">
+      ✓
+    </div>
+    <div class="text-left min-w-0">
+      <p id="toast-buyer" class="text-xs font-bold text-brand-black truncate">
+        Camila M. (Madrid)
+      </p>
+      <p class="text-[11px] text-zinc-600 leading-tight mt-0.5">
+        Acaba de adquirir <span class="font-semibold text-brand-purple">Guía Páginas Temáticas + 6 Bonus</span>
+      </p>
+      <p id="toast-time" class="text-[10px] text-zinc-400 mt-0.5">
+        Hace 3 minutos
+      </p>
+    </div>
+    <button onclick="document.getElementById('sales-toast').classList.add('hidden')"
+            aria-label="Cerrar notificación"
+            class="text-zinc-400 hover:text-zinc-700 text-xs px-1 self-start">
+      ✕
+    </button>
+  </div>
+
+  <script>
+    // Respaldo visual automático si algún archivo de imagen aún no está guardado junto a index.html
+    function createFallbackBox(title, subtitle, classes) {
+      const box = document.createElement('div');
+      box.className = `${classes} flex flex-col items-center justify-center p-1.5 text-center leading-tight`;
+      box.innerHTML = `<span class="text-[9px] font-extrabold">${title}</span><span class="text-[8px] opacity-80 mt-0.5">${subtitle}</span>`;
+      return box;
+    }
+
+    function createMiniChip(label) {
+      const chip = document.createElement('div');
+      chip.className = 'h-8 w-full rounded border border-zinc-200 bg-zinc-50 flex items-center justify-center text-[7px] font-bold text-zinc-700 px-0.5 truncate';
+      chip.textContent = label;
+      return chip;
+    }
+
+    // Notificaciones discretas y periódicas estilo prueba social minimalista
+    (function () {
+      const notifications = [
+        { buyer: "Camila M. • Madrid", time: "Hace 2 minutos" },
+        { buyer: "Valentina R. • Ciudad de México", time: "Hace 5 minutos" },
+        { buyer: "Sofía G. • Bogotá", time: "Hace 8 minutos" },
+        { buyer: "Lucía P. • Buenos Aires", time: "Hace 11 minutos" },
+        { buyer: "Andrea T. • Miami", time: "Hace 14 minutos" },
+        { buyer: "Paula S. • Barcelona", time: "Hace 18 minutos" },
+        { buyer: "Daniela C. • Santiago", time: "Hace 21 minutos" }
+      ];
+
+      const toast = document.getElementById("sales-toast");
+      const buyerEl = document.getElementById("toast-buyer");
+      const timeEl = document.getElementById("toast-time");
+      let index = 0;
+
+      function showNextToast() {
+        const item = notifications[index % notifications.length];
+        buyerEl.textContent = item.buyer;
+        timeEl.textContent = item.time;
+
+        toast.classList.remove("hidden");
+        toast.classList.remove("toast-enter");
+        void toast.offsetWidth; // Reinicia animación
+        toast.classList.add("toast-enter");
+
+        // Se oculta suavemente después de 5.5 segundos
+        setTimeout(() => {
+          toast.classList.add("hidden");
+        }, 5500);
+
+        index++;
+      }
+
+      // Primera aparición a los 6 segundos y luego cada 16 segundos
+      setTimeout(() => {
+        showNextToast();
+        setInterval(showNextToast, 16000);
+      }, 6000);
+    })();
+  </script>
+
+</body>
+</html>
